@@ -4,4 +4,5 @@ npm i body-parser
 npm i sequelize
 npm i sequelize-cli
 npm i nodemon
+npm i dotenv
 npx sequelize model:create --name employee --attributes name:string,email:string,gender:enum,mobile:string
